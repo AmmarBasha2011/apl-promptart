@@ -1,0 +1,20 @@
+{
+  "name": "promptart",
+  "package": "promptart",
+  "version": "1.0.0",
+  "title": "مكتبة promptart للغة APL",
+  "description": "مكتبة promptart للغة APL. كلمات عربية للغة APL تلف حزمة promptart.",
+  "entry": "promptart_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "promptart"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "promptart"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-promptart"
+}
